@@ -25,3 +25,6 @@ dist-ssr
 
 # LaTeX build output (only the PDFs copied to public/res are committed)
 latex/build
+
+# newest projects, but gitignore for now
+.incoming

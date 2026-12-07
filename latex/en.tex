@@ -43,8 +43,8 @@
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.3in}
 
 \urlstyle{same}
 
@@ -115,7 +115,7 @@
     \textbf{\Huge \scshape Chengharv Pen} \\ \vspace{1pt}
     \small +1 514-513-0099 $|$ \href{mailto:chengharvp@gmail.com}{\underline{chengharvp@gmail.com}} $|$ 
     \href{https://linkedin.com/in/chengharv-pen}{\underline{linkedin.com/in/chengharv-pen}} $|$
-    \href{https://chengharvpen.ca/}{\underline{chengharvpen.ca}}
+    \href{https://chengharv-pen.github.io/}{\underline{chengharv-pen.github.io}}
 \end{center}
 
 
@@ -127,7 +127,7 @@
           {Master of Science in Data Science \&\ Business Analytics}{Sept. 2026 -- Present}
     \resumeSubheading
       {Concordia University}{Montreal, QC}
-          {Bachelor of Science in Computer Science, with Distinction}{Sept. 2023 -- June 2026}
+          {Bachelor of Science in Computer Science}{Sept. 2023 -- June 2026}
   \resumeSubHeadingListEnd
 
 %-----------PROGRAMMING SKILLS-----------
@@ -136,8 +136,8 @@
     \small{\item{
      \textbf{Languages:}{ Python, Java, SQL, R, HTML/CSS, JavaScript, C/C++} \\
      \textbf{Libraries:}{ PyTorch, Scikit-learn, XGBoost, OpenCV, Pandas, NumPy, Matplotlib, Seaborn} \\
-     \textbf{Web:}{ React, Bootstrap, FastAPI } \\
-     \textbf{Developer Tools:}{ Git, Docker, Linux, GCP (Compute Engine), Postman } \\
+     \textbf{Web:}{ React, Bootstrap, Spring Boot, TanStack } \\
+     \textbf{Developer Tools:}{ Git, Docker, Linux, Postman, IntelliJ IDEA, Google Antigravity } \\
     }}
  \end{itemize}
 
@@ -146,36 +146,37 @@
     \resumeSubHeadingListStart
     
         \resumeProjectHeading
-          {\textbf{recommendosu} $|$ \emph{React, FastAPI, SQLite, Docker, PyTorch, XGBoost, discord.py}}{}
+          {\textbf{recommendosu} $|$ \emph{Java, Spring Boot, React, SQLite, Docker, XGBoost, PyTorch, JDA}}{}
           \resumeItemListStart
-            \resumeItem{Built and deployed a personalized osu! beatmap recommendation platform serving 35+ authenticated users, processing 154k ranked and loved beatmaps for content-based and player-preference modeling.}
-            \resumeItem{Designed a hybrid ranking pipeline combining nearest-neighbor similarity, difficulty, mod preferences and play history with CNN-XGBoost slot predictions matched to each player’s top and recent plays.}
-            \resumeItem{Developed the full-stack application with osu! OAuth, HTTPS, REST APIs, audio previews and incremental loading, backed by unit and integration tests.}
-            \resumeItem{Extended the platform with a Discord bot sharing its backend and database for filtered in-chat recommendations, and deployed both services on a VPS with Docker.}
+            \resumeItem{Built and deployed a personalized osu! beatmap recommender for 35+ authenticated users, scoring 3.1M mod-specific variants of 155k ranked and loved beatmaps on content and player preferences.}
+            \resumeItem{Designed a hybrid ranking pipeline combining nearest-neighbor similarity, difficulty, mod preferences and play history with XGBoost and MLP slot predictions matched to each player’s top and recent plays.}
+            \resumeItem{Rewrote the backend from Python and FastAPI to Java 25 and Spring Boot with virtual threads and a memory-mapped binary index, cutting a typical request to about 60 ms (195 ms worst case).}
+            \resumeItem{Developed the React and REST application with osu! OAuth, HTTPS, incremental loading and tests, plus a Java Discord bot sharing the backend, both deployed on a VPS with Docker.}
           \resumeItemListEnd
-          
+
       \resumeProjectHeading
-          {\textbf{Brain-to-Text CNN–Transformer} $|$ \emph{GCP, Docker, PyTorch, Scikit-learn,  Matplotlib, Seaborn}}{}
+          {\textbf{maze-generalization} $|$ \emph{Python, PyTorch, Optuna, Jupyter}}{}
           \resumeItemListStart
-            \resumeItem{Designed and implemented multiple CNN–Transformer architectures to replace a baseline RNN for neural-signal to phoneme transcription, improving feature extraction and long-range sequence modeling.}
-            \resumeItem{Integrated the new models directly into an existing research codebase, restructuring data pipelines, training loops, and evaluation interfaces for compatibility and reproducibility.}
-            \resumeItem{Built a reproducible Docker environment and mirrored the configuration on GCP VM instances, ensuring consistent execution across local and cloud systems.}
+            \resumeItem{Studied whether recurrent neural maze solvers generalize to unseen maze generators, larger sizes and mazes with loops, implementing nine maze generators, a weight-tied recurrent network (DTNet) and a feedforward baseline.}
+            \resumeItem{Trained on size-15 mazes from three generators; with zero-initialized residual blocks and more test-time iterations, solved 100\% of unseen-generator mazes up to size 511 (34$\times$ larger) where the baseline failed past size 31.}
+            \resumeItem{Diagnosed loss spikes and failures on mazes with loops using multi-seed runs, an Optuna hyperparameter search and pixel-level error analysis, fixing the instability with a lower learning rate.}
           \resumeItemListEnd
-          
+
       \resumeProjectHeading
           {\textbf{Computer Vision Algorithms} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
           \resumeItemListStart
-            \resumeItem{Implemented classical computer vision algorithms from scratch, including Gaussian subsampling, Harris corner detection, Canny edge detection, and Hough line detection, using NumPy and OpenCV.}
-            \resumeItem{Built an image-projection pipeline combining SIFT feature matching, Direct Linear Transform (DLT), and RANSAC to robustly estimate a homography and project an image onto a book cover.}
-            \resumeItem{Documented algorithmic foundations and experimental results in technical reports, analyzing implementation details, parameter choices, and failure cases through visualizations.}
+            \resumeItem{Implemented classical computer vision algorithms from scratch, including Gaussian subsampling, Harris corner detection, Canny edge detection and Hough line detection, using NumPy and OpenCV.}
+            \resumeItem{Built an image-projection pipeline combining SIFT feature matching, Direct Linear Transform (DLT) and RANSAC to robustly estimate a homography and project an image onto a book cover.}
+            \resumeItem{Documented algorithms and results in technical reports, analyzing parameter choices and failure cases with visualizations.}
           \resumeItemListEnd
-          
+
       \resumeProjectHeading
-          {\textbf{50-Object Classifier} $|$ \emph{PyTorch, Scikit-learn, Pandas, Matplotlib, Seaborn}}{}
+          {\textbf{BIXI Trip Duration Modelling} $|$ \emph{R, Linear Mixed-Effects Models, Team Project}}{}
           \resumeItemListStart
-            \resumeItem{Engineered a 3-layer MLP architecture using Xavier initialization, Batch Normalization, Dropout, and GELU activations to stabilize training and improve generalization.}
-            \resumeItem{Built a full training pipeline, using Cross-Entropy loss with label smoothing, gradient clipping, K-Fold validation, random search, and metric tracking.}
-            \resumeItem{Analyzed learning curves, confusion matrices, and misclassified samples to guide architecture refinements and diagnose generalization gaps.}
+            \resumeItem{Co-developed a four-person analysis of 2025 BIXI usage (50,286 station-days, 361 stations), testing whether trip duration differs between Plateau-Mont-Royal and suburban regions and between weekdays and weekends.}
+            \resumeItem{Cleaned raw trips by removing missing data and outliers, and used cutoff sensitivity checks (180, 300, 360 min) to show the results did not depend on the chosen threshold.}
+            \resumeItem{Compared interaction, weather (not retained) and weighted station random-intercept models in R using AIC/BIC and likelihood-ratio tests; a log transform cut residual skewness from 2.51 to 0.28.}
+            \resumeItem{Found suburban stations 1.66--1.84$\times$ longer than Plateau (F = 361, $p<0.0001$), with the gap widening on weekends, most on the North Shore (2.59$\times$).}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 

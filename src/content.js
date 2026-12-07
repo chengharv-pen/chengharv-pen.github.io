@@ -44,7 +44,7 @@ export const skills = [
     group: "web",
     items: [
       { name: "React", icon: "devicon-react-original colored" },
-      { name: "FastAPI", icon: "devicon-fastapi-plain colored" },
+      { name: "Spring Boot", icon: "devicon-spring-original colored" },
     ],
   },
   {
@@ -53,7 +53,7 @@ export const skills = [
       { name: "Git", icon: "devicon-git-plain colored" },
       { name: "Docker", icon: "devicon-docker-plain colored" },
       { name: "Linux", icon: "devicon-linux-plain" },
-      { name: "GCP", icon: "devicon-googlecloud-plain colored" },
+      { name: "IntelliJ IDEA", icon: "devicon-intellij-plain colored" },
     ],
   },
 ];
@@ -83,21 +83,21 @@ export const projects = [
   {
     kind: "github",
     link: "https://github.com/yoshi0428/recommendosu",
-    tags: ["PyTorch", "XGBoost", "FastAPI", "React", "Docker", "discord.py"],
+    tags: ["Java", "Spring Boot", "React", "XGBoost", "Docker", "JDA"],
     title: { en: "recommendosu", fr: "recommendosu" },
     description: {
-      en: "A personalized osu! beatmap recommender used by 35+ players, built on 154k ranked and loved beatmaps. A hybrid ranking pipeline blends nearest-neighbour similarity, difficulty, mod preferences and play history with CNN-XGBoost predictions matched to each player's top and recent plays. Served through a tested React + FastAPI app with osu! OAuth and a Discord bot, both deployed on a VPS with Docker.",
-      fr: "Un système de recommandation personnalisé de beatmaps osu! utilisé par plus de 35 joueurs, construit sur 154k beatmaps classées et « loved ». Un pipeline de classement hybride combine similarité par plus proches voisins, difficulté, préférences de mods et historique de jeu avec des prédictions CNN-XGBoost ajustées aux meilleures performances et parties récentes de chaque joueur. Le tout est servi par une application React + FastAPI testée, avec OAuth osu! et un bot Discord, déployés sur un VPS avec Docker.",
+      en: "A personalized osu! beatmap recommender used by 35+ players, scoring 3.1M mod-specific variants of 155k ranked and loved beatmaps. A hybrid ranking pipeline blends nearest-neighbour similarity, difficulty, mod preferences and play history with XGBoost + MLP slot predictions matched to each player's top and recent plays. The Java 25 + Spring Boot backend uses virtual threads and a memory-mapped index to answer a typical request in about 60 ms, behind a React app with osu! OAuth and a Java Discord bot, both deployed on a VPS with Docker.",
+      fr: "Un système de recommandation personnalisé de beatmaps osu! utilisé par plus de 35 joueurs, évaluant 3,1 M de variantes par combinaison de mods de 155k beatmaps classées et « loved ». Un pipeline de classement hybride combine similarité par plus proches voisins, difficulté, préférences de mods et historique de jeu avec des prédictions de slots XGBoost + MLP ajustées aux meilleures performances et parties récentes de chaque joueur. Le backend Java 25 + Spring Boot, avec fils virtuels et index mappé en mémoire, répond à une requête typique en environ 60 ms, derrière une application React avec OAuth osu! et un bot Discord en Java, déployés sur un VPS avec Docker.",
     },
   },
   {
     kind: "github",
-    link: "https://github.com/chengharv-pen/comp433_braintotext/tree/main/project_files",
-    tags: ["PyTorch", "Transformer", "Docker", "GCP"],
-    title: { en: "Brain-to-Text CNN-Transformer", fr: "Brain-to-Text CNN-Transformer" },
+    link: "https://github.com/yoshi0428/maze-generalization",
+    tags: ["PyTorch", "Optuna", "Recurrent networks"],
+    title: { en: "maze-generalization", fr: "maze-generalization" },
     description: {
-      en: "CNN-Transformer architectures replacing a baseline RNN for neural-signal to phoneme transcription, integrated into an existing research codebase and run reproducibly in Docker on local machines and GCP VMs.",
-      fr: "Des architectures CNN-Transformer remplaçant un RNN de référence pour la transcription de signaux neuronaux en phonèmes, intégrées à un code de recherche existant et exécutées de façon reproductible avec Docker, en local et sur des VM GCP.",
+      en: "Do neural maze solvers generalize to unseen maze generators, larger sizes and mazes with loops? Trained on size-15 mazes, a weight-tied recurrent network with zero-initialized blocks solves every unseen-generator maze up to size 511 (34x larger) given more test-time iterations, while a feedforward baseline fails beyond size 31. Multi-seed runs, an Optuna search and pixel-level error analysis explain why loops still break it.",
+      fr: "Les solveurs neuronaux de labyrinthes généralisent-ils à des générateurs inconnus, à des tailles plus grandes et à des labyrinthes avec boucles? Entraîné sur des labyrinthes de taille 15, un réseau récurrent à poids partagés et blocs initialisés à zéro résout tous les labyrinthes de générateurs inconnus jusqu'à la taille 511 (34 fois plus grand) avec plus d'itérations au test, alors qu'une base feedforward échoue au-delà de la taille 31. Des essais multi-graines, une recherche Optuna et une analyse d'erreurs par pixel expliquent pourquoi les boucles la font encore échouer.",
     },
   },
   {
@@ -108,16 +108,6 @@ export const projects = [
     description: {
       en: "Classical algorithms implemented from scratch (Harris corners, Canny edges, Hough lines) plus a SIFT + DLT + RANSAC pipeline that estimates a homography to project an image onto a book cover.",
       fr: "Des algorithmes classiques implémentés à partir de zéro (coins de Harris, contours de Canny, lignes de Hough), ainsi qu'un pipeline SIFT + DLT + RANSAC qui estime une homographie pour projeter une image sur une couverture de livre.",
-    },
-  },
-  {
-    kind: "github",
-    link: "https://github.com/chengharv-pen/50-Object-Classifier",
-    tags: ["PyTorch", "MLP", "K-Fold"],
-    title: { en: "50-Object Classifier", fr: "Classificateur de 50 objets" },
-    description: {
-      en: "A 3-layer MLP (Xavier init, BatchNorm, Dropout, GELU) with a full training pipeline: label smoothing, gradient clipping, K-Fold validation and random search, tuned by reading learning curves and confusion matrices.",
-      fr: "Un MLP à 3 couches (initialisation Xavier, BatchNorm, Dropout, GELU) avec un pipeline d'entraînement complet : lissage des étiquettes, écrêtage du gradient, validation K-Fold et recherche aléatoire, ajusté à l'aide des courbes d'apprentissage et des matrices de confusion.",
     },
   },
   {
