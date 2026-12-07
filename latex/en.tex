@@ -1,0 +1,205 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Chengharv Pen} \\ \vspace{1pt}
+    \small +1 514-513-0099 $|$ \href{mailto:chengharvp@gmail.com}{\underline{chengharvp@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/chengharv-pen}{\underline{linkedin.com/in/chengharv-pen}} $|$
+    \href{https://chengharvpen.ca/}{\underline{chengharvpen.ca}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {HEC Montreal}{Montreal, QC}
+          {Master of Science in Data Science \&\ Business Analytics}{Sept. 2026 -- Present}
+    \resumeSubheading
+      {Concordia University}{Montreal, QC}
+          {Bachelor of Science in Computer Science, with Distinction}{Sept. 2023 -- June 2026}
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages:}{ Python, Java, SQL, R, HTML/CSS, JavaScript, C/C++} \\
+     \textbf{Libraries:}{ PyTorch, Scikit-learn, XGBoost, OpenCV, Pandas, NumPy, Matplotlib, Seaborn} \\
+     \textbf{Web:}{ React, Bootstrap, FastAPI } \\
+     \textbf{Developer Tools:}{ Git, Docker, Linux, GCP (Compute Engine), Postman } \\
+    }}
+ \end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    
+        \resumeProjectHeading
+          {\textbf{recommendosu} $|$ \emph{React, FastAPI, SQLite, Docker, PyTorch, XGBoost, discord.py}}{}
+          \resumeItemListStart
+            \resumeItem{Built and deployed a personalized osu! beatmap recommendation platform serving 35+ authenticated users, processing 154k ranked and loved beatmaps for content-based and player-preference modeling.}
+            \resumeItem{Designed a hybrid ranking pipeline combining nearest-neighbor similarity, difficulty, mod preferences and play history with CNN-XGBoost slot predictions matched to each player’s top and recent plays.}
+            \resumeItem{Developed the full-stack application with osu! OAuth, HTTPS, REST APIs, audio previews and incremental loading, backed by unit and integration tests.}
+            \resumeItem{Extended the platform with a Discord bot sharing its backend and database for filtered in-chat recommendations, and deployed both services on a VPS with Docker.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Brain-to-Text CNN–Transformer} $|$ \emph{GCP, Docker, PyTorch, Scikit-learn,  Matplotlib, Seaborn}}{}
+          \resumeItemListStart
+            \resumeItem{Designed and implemented multiple CNN–Transformer architectures to replace a baseline RNN for neural-signal to phoneme transcription, improving feature extraction and long-range sequence modeling.}
+            \resumeItem{Integrated the new models directly into an existing research codebase, restructuring data pipelines, training loops, and evaluation interfaces for compatibility and reproducibility.}
+            \resumeItem{Built a reproducible Docker environment and mirrored the configuration on GCP VM instances, ensuring consistent execution across local and cloud systems.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Computer Vision Algorithms} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented classical computer vision algorithms from scratch, including Gaussian subsampling, Harris corner detection, Canny edge detection, and Hough line detection, using NumPy and OpenCV.}
+            \resumeItem{Built an image-projection pipeline combining SIFT feature matching, Direct Linear Transform (DLT), and RANSAC to robustly estimate a homography and project an image onto a book cover.}
+            \resumeItem{Documented algorithmic foundations and experimental results in technical reports, analyzing implementation details, parameter choices, and failure cases through visualizations.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{50-Object Classifier} $|$ \emph{PyTorch, Scikit-learn, Pandas, Matplotlib, Seaborn}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered a 3-layer MLP architecture using Xavier initialization, Batch Normalization, Dropout, and GELU activations to stabilize training and improve generalization.}
+            \resumeItem{Built a full training pipeline, using Cross-Entropy loss with label smoothing, gradient clipping, K-Fold validation, random search, and metric tracking.}
+            \resumeItem{Analyzed learning curves, confusion matrices, and misclassified samples to guide architecture refinements and diagnose generalization gaps.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------%
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Crew Member}{June 2023 -- Jan 2024}
+      {McDonald's}{Saint-Eustache, QC}
+      \resumeItemListStart
+        \resumeItem{Worked in a fast-paced, high-pressure environment requiring multitasking and strict time constraints.}
+        \resumeItem{Collaborated within a team to adapt quickly to changing priorities and workload demands.}
+        \resumeItem{Followed standardized procedures while maintaining attention to detail and safety compliance.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-20pt}
+
+% %-----------INTERESTS-----------%
+% \section{}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Interests:}{ Rhythm Games, Music, Manga } \\
+%     }}
+%  \end{itemize}
+
+% %-------------------------------------------
+\end{document}
