@@ -163,20 +163,19 @@
           \resumeItemListEnd
 
       \resumeProjectHeading
+          {\textbf{BIXI Trip Duration Modelling} $|$ \emph{R, Linear Mixed-Effects Models, Team Project}}{}
+          \resumeItemListStart
+            \resumeItem{Co-developed a four-person analysis of 2025 BIXI usage (50,286 station-days), comparing trip duration between Plateau-Mont-Royal and suburban regions on weekdays and weekends, with outlier-cutoff sensitivity checks.}
+            \resumeItem{Compared interaction, weather (not retained) and weighted station random-intercept models in R using AIC/BIC and likelihood-ratio tests; a log transform cut residual skewness from 2.51 to 0.28.}
+            \resumeItem{Found suburban stations 1.66--1.84$\times$ longer than Plateau (F = 361, $p<0.0001$), with the gap widening on weekends, most on the North Shore (2.59$\times$).}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
           {\textbf{Computer Vision Algorithms} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
           \resumeItemListStart
             \resumeItem{Implemented classical computer vision algorithms from scratch, including Gaussian subsampling, Harris corner detection, Canny edge detection and Hough line detection, using NumPy and OpenCV.}
             \resumeItem{Built an image-projection pipeline combining SIFT feature matching, Direct Linear Transform (DLT) and RANSAC to robustly estimate a homography and project an image onto a book cover.}
             \resumeItem{Documented algorithms and results in technical reports, analyzing parameter choices and failure cases with visualizations.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{BIXI Trip Duration Modelling} $|$ \emph{R, Linear Mixed-Effects Models, Team Project}}{}
-          \resumeItemListStart
-            \resumeItem{Co-developed a four-person analysis of 2025 BIXI usage (50,286 station-days, 361 stations), testing whether trip duration differs between Plateau-Mont-Royal and suburban regions and between weekdays and weekends.}
-            \resumeItem{Cleaned raw trips by removing missing data and outliers, and used cutoff sensitivity checks (180, 300, 360 min) to show the results did not depend on the chosen threshold.}
-            \resumeItem{Compared interaction, weather (not retained) and weighted station random-intercept models in R using AIC/BIC and likelihood-ratio tests; a log transform cut residual skewness from 2.51 to 0.28.}
-            \resumeItem{Found suburban stations 1.66--1.84$\times$ longer than Plateau (F = 361, $p<0.0001$), with the gap widening on weekends, most on the North Shore (2.59$\times$).}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 

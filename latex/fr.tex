@@ -165,20 +165,19 @@
       \resumeItemListEnd
 
     \resumeProjectHeading
+      {\textbf{Modélisation de la durée des trajets BIXI} $|$ \emph{R, Modèles linéaires mixtes, Projet d’équipe}}{}
+      \resumeItemListStart
+        \resumeItem{Co-développé l’analyse d’une équipe de quatre sur l’usage BIXI 2025 (50 286 station-jours): durée des trajets entre le Plateau-Mont-Royal et la banlieue, semaine et fin de semaine, avec tests de sensibilité aux valeurs aberrantes.}
+        \resumeItem{Comparé en R des modèles à interactions, avec météo (non retenue) et pondérés à intercepts aléatoires par station (AIC/BIC, rapport de vraisemblance); le log réduit l’asymétrie de 2,51 à 0,28.}
+        \resumeItem{Constaté des trajets 1,66 à 1,84$\times$ plus longs en banlieue qu’au Plateau (F = 361, $p<0{,}0001$), un écart qui s’accentue la fin de semaine, surtout sur la Rive-Nord (2,59$\times$).}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
       {\textbf{Algorithmes de vision par ordinateur} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
       \resumeItemListStart
         \resumeItem{Implémenté à partir de zéro des algorithmes classiques de vision par ordinateur, dont le sous-échantillonnage gaussien, Harris, Canny et Hough, avec NumPy et OpenCV.}
         \resumeItem{Développé un pipeline de projection combinant SIFT, la transformation linéaire directe (DLT) et RANSAC pour estimer une homographie et projeter une image sur une couverture de livre.}
         \resumeItem{Documenté les algorithmes et les résultats dans des rapports techniques, en analysant les choix de paramètres et les cas d’échec.}
-      \resumeItemListEnd
-
-    \resumeProjectHeading
-      {\textbf{Modélisation de la durée des trajets BIXI} $|$ \emph{R, Modèles linéaires mixtes, Projet d’équipe}}{}
-      \resumeItemListStart
-        \resumeItem{Co-développé l’analyse d’une équipe de quatre sur l’usage BIXI 2025 (50 286 station-jours): la durée des trajets diffère-t-elle entre le Plateau-Mont-Royal et la banlieue, et entre semaine et fin de semaine?}
-        \resumeItem{Nettoyé les trajets en retirant les données manquantes et valeurs aberrantes, puis vérifié par des seuils (180, 300, 360 min) que les résultats ne dépendent pas du seuil retenu.}
-        \resumeItem{Comparé en R des modèles à interactions, avec météo (non retenue) et pondérés à intercepts aléatoires par station (AIC/BIC, rapport de vraisemblance); le log réduit l’asymétrie de 2,51 à 0,28.}
-        \resumeItem{Constaté des trajets 1,66 à 1,84$\times$ plus longs en banlieue qu’au Plateau (F = 361, $p<0{,}0001$), un écart qui s’accentue la fin de semaine, surtout sur la Rive-Nord (2,59$\times$).}
       \resumeItemListEnd
 \resumeSubHeadingListEnd
 
