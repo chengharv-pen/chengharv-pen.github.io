@@ -2,7 +2,7 @@
 // Projects and skills are shared; only their text is translated.
 
 export const links = {
-  github: "https://github.com/chengharv-pen",
+  github: "https://github.com/yoshi0428",
   linkedin: "https://www.linkedin.com/in/chengharv-pen",
   facebook: "https://www.facebook.com/chengharv.pen",
   whatsapp: "https://wa.me/15145130099",
@@ -120,17 +120,6 @@ export const projects = [
       fr: "LSTM et Transformer qui prédisent les températures, étant donné une série chronologique de températures moyennes.",
     },
   },
-  // Hidden for now; uncomment to show it again.
-  // {
-  //   kind: "colab",
-  //   link: "https://colab.research.google.com/github/chengharv-pen/Recommender-System/blob/main/project_notebook.ipynb",
-  //   tags: ["Collaborative filtering", "Association rules"],
-  //   title: { en: "Recommender System", fr: "Système de recommandation" },
-  //   description: {
-  //     en: "Applying Collaborative Filtering and Association Rule Mining on an e-commerce dataset.",
-  //     fr: "Application du filtrage collaboratif et de l'extraction de règles d'association à un ensemble de données de commerce électronique.",
-  //   },
-  // },
 ];
 
 export const text = {
