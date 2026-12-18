@@ -45,6 +45,7 @@ export const skills = [
     items: [
       { name: "React", icon: "devicon-react-original colored" },
       { name: "Spring Boot", icon: "devicon-spring-original colored" },
+      { name: "FastAPI", icon: "devicon-fastapi-plain colored" },
     ],
   },
   {
@@ -136,8 +137,8 @@ export const text = {
       kicker: "# who I am",
       heading: "About",
       blurb: [
-        "I started computer science at Concordia leaning toward software engineering. That changed once I took courses in big data, machine learning, deep learning and computer vision. Neural networks were completely foreign to me before those classes; after them, I kept noticing problems that data could help solve.",
-        "That's why I'm now doing an M.Sc. in Data Science & Business Analytics at HEC Montréal. The part I enjoy most is the whole path from raw data to something people actually use: for recommendosu, that meant processing 154k osu! beatmaps, building a hybrid ranking pipeline around a CNN-XGBoost model, and shipping it as a web app and Discord bot that 35+ players use.",
+        "I'm an M.Sc. student in Data Science & Business Analytics at HEC Montréal with a B.Sc. in Computer Science (with Distinction) from Concordia University, fluent in both French and English.",
+        "What excites me most is taking messy, real-world data all the way to something people actually use: combining statistical rigor, machine learning, and solid software engineering. Recently, I built and deployed recommendosu, a hybrid XGBoost + MLP recommender scoring 3.1M beatmap variants in ~60 ms for 35+ active players, researched out-of-distribution generalization in recurrent neural networks (maze-generalization), and co-led a mixed-effects statistical analysis of 50k+ BIXI station-days in R.",
       ],
       photoAlt: "Portrait of Chengharv Pen",
       groups: { languages: "Languages", ml: "ML & data", web: "Web", tools: "Tools" },
@@ -171,8 +172,8 @@ export const text = {
       kicker: "# qui je suis",
       heading: "À propos",
       blurb: [
-        "J'ai commencé l'informatique à Concordia en penchant plutôt vers le génie logiciel. Ça a changé quand j'ai suivi des cours en big data, en apprentissage automatique, en apprentissage profond et en vision par ordinateur. Les réseaux de neurones m'étaient complètement étrangers avant ces cours; après, je voyais partout des problèmes que les données pouvaient aider à résoudre.",
-        "C'est pourquoi je fais maintenant une M. Sc. en science des données et analytique d'affaires à HEC Montréal. Ce que je préfère, c'est tout le chemin entre les données brutes et quelque chose que les gens utilisent vraiment : pour recommendosu, ça voulait dire traiter 154k beatmaps osu!, construire un pipeline de classement hybride autour d'un modèle CNN-XGBoost, puis le déployer dans une application web et un bot Discord utilisés par plus de 35 joueurs.",
+        "Étudiant à la maîtrise en science des données et analytique d'affaires à HEC Montréal, je suis diplômé d'un baccalauréat en informatique (avec distinction) de l'Université Concordia et bilingue en français et en anglais.",
+        "Ce qui me motive le plus, c'est de partir de données réelles et complexes pour bâtir des modèles et des pipelines qui servent concrètement aux utilisateurs. J'ai notamment conçu et déployé recommendosu, un système de recommandation hybride (XGBoost + MLP) évaluant 3,1 M de variantes en ~60 ms pour plus de 35 joueurs actifs, étudié la généralisation hors distribution de réseaux récurrents (maze-generalization) et co-réalisé une modélisation par effets mixtes en R sur plus de 50 000 station-jours BIXI.",
       ],
       photoAlt: "Portrait de Chengharv Pen",
       groups: { languages: "Langages", ml: "ML et données", web: "Web", tools: "Outils" },
