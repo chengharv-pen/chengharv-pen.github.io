@@ -182,5 +182,5 @@ export default function ClusterCanvas() {
     };
   }, []);
 
-  return <canvas ref={canvasRef} className="clusters" aria-hidden="true" />;
+  return <canvas ref={canvasRef} className="clusters" />;
 }

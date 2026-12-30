@@ -127,7 +127,7 @@
           {Master of Science in Data Science \&\ Business Analytics}{Sept. 2026 -- Present}
     \resumeSubheading
       {Concordia University}{Montreal, QC}
-          {Bachelor of Science in Computer Science}{Sept. 2023 -- June 2026}
+          {Bachelor of Science in Computer Science, with Distinction}{Sept. 2023 -- June 2026}
   \resumeSubHeadingListEnd
 
 %-----------PROGRAMMING SKILLS-----------
@@ -146,16 +146,16 @@
     \resumeSubHeadingListStart
     
         \resumeProjectHeading
-          {\textbf{recommendosu} $|$ \emph{Java, Spring Boot, React, SQLite, Docker, XGBoost, PyTorch, JDA}}{}
+          {\href{https://recommendosu.com/}{\textbf{recommendosu}} $|$ \emph{Java, Spring Boot, React, SQLite, Docker, XGBoost, PyTorch, JDA}}{}
           \resumeItemListStart
             \resumeItem{Built and deployed a personalized osu! beatmap recommender for 35+ authenticated users, scoring 3.1M mod-specific variants of 155k ranked and loved beatmaps on content and player preferences.}
             \resumeItem{Designed a hybrid ranking pipeline combining nearest-neighbor similarity, difficulty, mod preferences and play history with XGBoost and MLP slot predictions matched to each player’s top and recent plays.}
-            \resumeItem{Rewrote the backend from Python and FastAPI to Java 25 and Spring Boot with virtual threads and a memory-mapped binary index, cutting a typical request to about 60 ms (195 ms worst case).}
+            \resumeItem{Rewrote the backend from Python and FastAPI to Java 25 and Spring Boot with virtual threads and a memory-mapped binary index, cutting a typical request to about 60 ms ($\sim$160 ms worst case).}
             \resumeItem{Developed the React and REST application with osu! OAuth, HTTPS, incremental loading and tests, plus a Java Discord bot sharing the backend, both deployed on a VPS with Docker.}
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{maze-generalization} $|$ \emph{Python, PyTorch, Optuna, Jupyter}}{}
+          {\href{https://github.com/yoshi0428/maze-generalization}{\textbf{maze-generalization}} $|$ \emph{Python, PyTorch, Optuna, Jupyter}}{}
           \resumeItemListStart
             \resumeItem{Studied whether recurrent neural maze solvers generalize to unseen maze generators, larger sizes and mazes with loops, implementing nine maze generators, a weight-tied recurrent network (DTNet) and a feedforward baseline.}
             \resumeItem{Trained on size-15 mazes from three generators; with zero-initialized residual blocks and more test-time iterations, solved 100\% of unseen-generator mazes up to size 511 (34$\times$ larger) where the baseline failed past size 31.}
@@ -163,15 +163,15 @@
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{BIXI Trip Duration Modelling} $|$ \emph{R, Linear Mixed-Effects Models, Team Project}}{}
+          {\href{https://chengharv-pen.github.io/\#project-bixi-analysis}{\textbf{BIXI Trip Duration Modelling}} $|$ \emph{R, Linear Mixed-Effects Models, Team Project}}{}
           \resumeItemListStart
             \resumeItem{Co-developed a four-person analysis of 2025 BIXI usage (50,286 station-days), comparing trip duration between Plateau-Mont-Royal and suburban regions on weekdays and weekends, with outlier-cutoff sensitivity checks.}
             \resumeItem{Compared interaction, weather (not retained) and weighted station random-intercept models in R using AIC/BIC and likelihood-ratio tests; a log transform cut residual skewness from 2.51 to 0.28.}
-            \resumeItem{Found suburban stations 1.66--1.84$\times$ longer than Plateau (F = 361, $p<0.0001$), with the gap widening on weekends, most on the North Shore (2.59$\times$).}
+            \resumeItem{Found typical suburban durations 1.66--1.84$\times$ longer than Plateau on weekdays (F = 361, $p<0.0001$), widening on weekends/holidays, most on the North Shore (2.59$\times$).}
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{Computer Vision Algorithms} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
+          {\href{https://github.com/chengharv-pen/ComputerVision}{\textbf{Computer Vision Algorithms}} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
           \resumeItemListStart
             \resumeItem{Implemented classical computer vision algorithms from scratch, including Gaussian subsampling, Harris corner detection, Canny edge detection and Hough line detection, using NumPy and OpenCV.}
             \resumeItem{Built an image-projection pipeline combining SIFT feature matching, Direct Linear Transform (DLT) and RANSAC to robustly estimate a homography and project an image onto a book cover.}

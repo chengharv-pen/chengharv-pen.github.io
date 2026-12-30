@@ -1,0 +1,31 @@
+/* Contact section */
+
+.contact {
+  max-width: 40rem;
+  padding-bottom: 5rem;
+}
+
+.contact__text {
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.contact__email {
+  display: inline-block;
+  margin: 1.5rem 0 2rem;
+  font-family: var(--mono);
+  font-size: clamp(1.05rem, 3.5vw, 1.6rem);
+  overflow-wrap: anywhere;
+  border-bottom: 2px solid var(--mint);
+  transition: color 0.2s;
+}
+
+.contact__email:hover {
+  color: var(--mint);
+}
+
+.contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

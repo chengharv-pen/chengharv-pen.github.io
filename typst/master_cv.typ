@@ -62,7 +62,7 @@ Relevant Coursework: Big Data Analytics, Machine Learning, Deep Learning, Comput
 _Java 25, Spring Boot, React, SQLite, Docker, XGBoost, PyTorch, JDA_
 - Built and deployed an end-to-end personalized beatmap recommender serving 35+ authenticated players, scoring 3.1M mod-specific variants across 155k ranked and loved beatmaps on content and player preferences.
 - Designed a hybrid ranking pipeline combining nearest-neighbor similarity, difficulty, mod preferences, and play history with XGBoost and MLP slot predictions matched to each player’s top and recent plays.
-- Rewrote the backend from Python/FastAPI to Java 25 and Spring Boot using virtual threads and a memory-mapped binary index, reducing typical request latency to ~60 ms (195 ms worst case).
+- Rewrote the backend from Python/FastAPI to Java 25 and Spring Boot using virtual threads and a memory-mapped binary index, reducing typical request latency to ~60 ms (~160 ms worst case).
 - Developed the React/REST web application (osu! OAuth, HTTPS, incremental loading, automated tests) and a companion Java Discord bot (JDA) sharing the backend, both deployed on a VPS with Docker.
 
 *maze-generalization — Out-of-Distribution Recurrent Maze Solvers* (#link("https://github.com/yoshi0428/maze-generalization")[GitHub]) #h(1fr) *Oct. 2026 – Dec. 2026* \
@@ -71,11 +71,11 @@ _Python, PyTorch, Optuna, Jupyter_
 - Trained on size-15 mazes from three generators; using zero-initialized residual blocks and additional test-time iterations, solved 100% of unseen-generator mazes up to size 511 (34× larger) where the baseline failed past size 31.
 - Diagnosed training loss spikes and loop-maze failures via multi-seed experiments, an Optuna hyperparameter search, and pixel-level error analysis, resolving instability with a lower learning rate.
 
-*BIXI Trip Duration Modelling (Team Project)* #h(1fr) *Fall 2026* \
+*BIXI Trip Duration Modelling (Team Project)* (#link("https://chengharv-pen.github.io/#project-bixi-analysis")[Reports]) #h(1fr) *Fall 2026* \
 _R, Linear Mixed-Effects Models_
 - Co-developed a four-person statistical analysis of 2025 BIXI usage (50,286 station-days), comparing trip durations between Plateau-Mont-Royal and suburban regions across weekdays and weekends with outlier-cutoff sensitivity checks.
 - Compared interaction, weather (not retained), and weighted station random-intercept models in R using AIC/BIC and likelihood-ratio tests; applied a log transformation reducing residual skewness from 2.51 to 0.28.
-- Quantified suburban trips as 1.66–1.84× longer than Plateau trips ($F = 361$, $p < 0.0001$), with the gap widening on weekends—most notably on the North Shore (2.59×).
+- Quantified typical suburban durations as 1.66–1.84× longer than Plateau on weekdays ($F = 361$, $p < 0.0001$), with the gap widening on weekends/holidays—most notably on the North Shore (2.59×).
 
 *Brain-to-Text '25 — Neural Speech Decoding (COMP 433 Team Project)* (#link("https://github.com/chengharv-pen/comp433_braintotext")[GitHub]) #h(1fr) *Oct. 2025 – Dec. 2025* \
 _Python, PyTorch, CNN-Transformer, RNN, Docker, GCP, Redis, OPT LLM_

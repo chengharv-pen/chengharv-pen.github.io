@@ -27,7 +27,7 @@ Open the URL Vite prints (usually http://localhost:5173). Edits reload in the br
 
 All text, projects, skills, education and links are in [`src/content.js`](src/content.js), with English and French side by side.
 
-- **Add a project:** add an entry to `projects`. Set `kind` to `"github"` or `"colab"`, which picks the icon and link label.
+- **Add a project:** add an entry to `projects`. Set `kind` to `"github"`, `"colab"`, or `"report"`. Add showcase visuals in `public/res/projects/` and reference them in `media` (`type: "image"` or `"video"`).
 - **Add a skill:** add an item to one of the `skills` groups, using a [Devicon](https://devicon.dev/) (or Font Awesome) class name for `icon`.
 - **Education:** edit the `education` list.
 - **Photo:** replace `public/res/pic_cropped.png`, keeping the same name.

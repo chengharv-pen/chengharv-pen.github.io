@@ -16,7 +16,8 @@
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
-\usepackage[english]{babel}
+\usepackage[french]{babel}
+\frenchbsetup{StandardLists=true}
 \usepackage{tabularx}
 \input{glyphtounicode}
 
@@ -127,7 +128,7 @@
           {Maîtrise en Science des Données et Analytique d’affaires}{Sept. 2026 -- Présent}
     \resumeSubheading
       {Concordia University}{Montréal, QC}
-          {Baccalauréat en Informatique}{Sept. 2023 -- Juin 2026}
+          {Baccalauréat en Informatique, avec distinction}{Sept. 2023 -- Juin 2026}
           % \resumeItem{Cours Pertinents: Apprentissage Machine, Apprentissage Profond, Réseaux Informatiques}
   \resumeSubHeadingListEnd
 
@@ -148,16 +149,16 @@
   \resumeSubHeadingListStart
 
     \resumeProjectHeading
-      {\textbf{recommendosu} $|$ \emph{Java, Spring Boot, React, SQLite, Docker, XGBoost, PyTorch, JDA}}{}
+      {\href{https://recommendosu.com/}{\textbf{recommendosu}} $|$ \emph{Java, Spring Boot, React, SQLite, Docker, XGBoost, PyTorch, JDA}}{}
       \resumeItemListStart
         \resumeItem{Développé et déployé un recommandeur personnalisé de beatmaps osu! pour 35+ utilisateurs authentifiés, évaluant 3,1 M de variantes par combinaison de mods de 155k beatmaps \emph{ranked} et \emph{loved}.}
         \resumeItem{Conçu un pipeline de classement hybride combinant plus proches voisins, difficulté, préférences de mods et historique de jeu avec des prédictions de slots XGBoost et MLP appariées aux meilleurs scores du joueur.}
-        \resumeItem{Réécrit le backend de Python et FastAPI vers Java 25 et Spring Boot avec fils virtuels et index binaire mappé en mémoire, réduisant une requête typique à environ 60 ms (195 ms dans le pire cas).}
+        \resumeItem{Réécrit le backend de Python et FastAPI vers Java 25 et Spring Boot avec fils virtuels et index binaire mappé en mémoire, réduisant une requête typique à environ 60 ms ($\sim$160 ms dans le pire cas).}
         \resumeItem{Développé l’application React et REST avec OAuth osu!, HTTPS, chargement progressif et tests, ainsi qu’un bot Discord en Java partageant le backend, déployés sur un VPS avec Docker.}
       \resumeItemListEnd
 
     \resumeProjectHeading
-      {\textbf{maze-generalization} $|$ \emph{Python, PyTorch, Optuna, Jupyter}}{}
+      {\href{https://github.com/yoshi0428/maze-generalization}{\textbf{maze-generalization}} $|$ \emph{Python, PyTorch, Optuna, Jupyter}}{}
       \resumeItemListStart
         \resumeItem{Étudié si des solveurs de labyrinthes récurrents généralisent à des générateurs inconnus, des tailles plus grandes et des boucles, en implémentant neuf générateurs, un réseau récurrent (DTNet) et une base feedforward.}
         \resumeItem{Entraîné sur des labyrinthes de taille 15 issus de trois générateurs; avec blocs résiduels initialisés à zéro et plus d’itérations au test, résolu 100\,\% des labyrinthes inconnus jusqu’à 511 (34$\times$ plus grand).}
@@ -165,15 +166,15 @@
       \resumeItemListEnd
 
     \resumeProjectHeading
-      {\textbf{Modélisation de la durée des trajets BIXI} $|$ \emph{R, Modèles linéaires mixtes, Projet d’équipe}}{}
+      {\href{https://chengharv-pen.github.io/\#project-bixi-analysis}{\textbf{Modélisation de la durée des trajets BIXI}} $|$ \emph{R, Modèles linéaires mixtes, Projet d’équipe}}{}
       \resumeItemListStart
         \resumeItem{Co-développé l’analyse d’une équipe de quatre sur l’usage BIXI 2025 (50 286 station-jours): durée des trajets entre le Plateau-Mont-Royal et la banlieue, semaine et fin de semaine, avec tests de sensibilité aux valeurs aberrantes.}
         \resumeItem{Comparé en R des modèles à interactions, avec météo (non retenue) et pondérés à intercepts aléatoires par station (AIC/BIC, rapport de vraisemblance); le log réduit l’asymétrie de 2,51 à 0,28.}
-        \resumeItem{Constaté des trajets 1,66 à 1,84$\times$ plus longs en banlieue qu’au Plateau (F = 361, $p<0{,}0001$), un écart qui s’accentue la fin de semaine, surtout sur la Rive-Nord (2,59$\times$).}
+        \resumeItem{Constaté des durées typiques 1,66--1,84$\times$ plus longues en banlieue en semaine (F = 361, $p<0{,}0001$), un écart accru la fin de semaine/fériés, surtout sur la Rive-Nord (2,59$\times$).}
       \resumeItemListEnd
 
     \resumeProjectHeading
-      {\textbf{Algorithmes de vision par ordinateur} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
+      {\href{https://github.com/chengharv-pen/ComputerVision}{\textbf{Algorithmes de vision par ordinateur}} $|$ \emph{Python, NumPy, OpenCV, Matplotlib}}{}
       \resumeItemListStart
         \resumeItem{Implémenté à partir de zéro des algorithmes classiques de vision par ordinateur, dont le sous-échantillonnage gaussien, Harris, Canny et Hough, avec NumPy et OpenCV.}
         \resumeItem{Développé un pipeline de projection combinant SIFT, la transformation linéaire directe (DLT) et RANSAC pour estimer une homographie et projeter une image sur une couverture de livre.}

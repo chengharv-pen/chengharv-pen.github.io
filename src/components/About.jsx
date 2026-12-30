@@ -34,10 +34,9 @@ export default function About({ t, language }) {
         </div>
 
         <div className="about__body">
-          {t.about.blurb.map((para, i) => (
-            // Index key: the same paragraph keeps its DOM node across languages.
-            <p key={i} className="about__blurb reveal">
-              {para}
+          {t.about.blurb.map((para) => (
+            <p key={para.id} className="about__blurb reveal">
+              {para.text}
             </p>
           ))}
 
